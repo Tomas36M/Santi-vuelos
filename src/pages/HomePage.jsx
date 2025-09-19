@@ -66,6 +66,81 @@ const HomePage = () => {
         </div>
       </section>
 
+      {/* CEO Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            {/* CEO Image */}
+            <div className="order-2 lg:order-1">
+              <div className="relative">
+                <img
+                  src="/images/ceo-santi.jpg"
+                  alt="Santiago - CEO de SantiVuelos"
+                  className="w-full max-w-md mx-auto lg:mx-0 rounded-2xl shadow-2xl transform hover:scale-105 transition-transform duration-300"
+                  onError={(e) => {
+                    e.target.src = 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop&crop=face';
+                  }}
+                />
+                <div className="absolute -bottom-6 -right-6 bg-primary-600 text-white p-4 rounded-xl shadow-lg">
+                  <FaPlane className="text-2xl" />
+                </div>
+              </div>
+            </div>
+
+            {/* CEO Content */}
+            <div className="order-1 lg:order-2">
+              <div className="mb-6">
+                <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                  Conoce a nuestro CEO
+                </h2>
+                <div className="w-24 h-1 bg-primary-600 mb-6"></div>
+              </div>
+              
+              <div className="space-y-6">
+                <div>
+                  <h3 className="text-2xl font-semibold text-primary-600 mb-2">Santiago</h3>
+                  <p className="text-lg text-gray-600 font-medium">CEO y Fundador de SantiVuelos</p>
+                </div>
+                
+                <blockquote className="text-lg text-gray-700 italic border-l-4 border-primary-600 pl-6">
+                  "Mi misión es hacer que viajar sea accesible para todos. En SantiVuelos, trabajamos 
+                  día a día para ofrecerte los mejores precios sin comprometer la calidad del servicio."
+                </blockquote>
+                
+                <div className="space-y-4">
+                  <div className="flex items-start space-x-3">
+                    <div className="flex-shrink-0 w-2 h-2 bg-primary-600 rounded-full mt-2"></div>
+                    <p className="text-gray-600">
+                      <strong>10+ años</strong> de experiencia en la industria de viajes
+                    </p>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="flex-shrink-0 w-2 h-2 bg-primary-600 rounded-full mt-2"></div>
+                    <p className="text-gray-600">
+                      <strong>1M+ clientes</strong> satisfechos en toda España
+                    </p>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="flex-shrink-0 w-2 h-2 bg-primary-600 rounded-full mt-2"></div>
+                    <p className="text-gray-600">
+                      <strong>Compromiso</strong> con la innovación y la excelencia
+                    </p>
+                  </div>
+                </div>
+
+                <div className="pt-4">
+                  <p className="text-gray-600 font-medium">
+                    "Cada vuelo que reservas con nosotros es una nueva aventura. 
+                    ¡Te ayudamos a hacer realidad tus sueños de viaje!"
+                  </p>
+                  <p className="text-primary-600 font-semibold mt-2">— Santiago, CEO</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Benefits Section */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
